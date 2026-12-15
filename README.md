@@ -1,5 +1,20 @@
 # Muse Shell（壳）
 
+> **继任者已发布：[catbreast/droidstage](https://github.com/catbreast/droidstage)**
+>
+> 这套壳的下一代已经整理成公开仓库 droidstage：真 Debian 容器 +
+> Rust 守护进程 commd + 70 KB 极薄壳 App，黑屏遮罩默认化
+> （AI 解锁、屏幕保持纯黑、自定义点击撤罩）、虚拟屏元素树、
+> 抗 OEM 冻结、零 VPS 的 Cloudflare Worker 中继+MCP 模板
+> （给只有 Gemini 的用户）。新项目请去那边；本仓库保留作历史。
+>
+> **Successor: [catbreast/droidstage](https://github.com/catbreast/droidstage)** —
+> the next generation of this shell, now a public repo: real Debian
+> container + Rust daemon + 70 KB thin app, blackout curtain by
+> default, virtual-display element tree, OEM-freezer survival, and
+> a zero-VPS Cloudflare Worker relay + MCP template. New users
+> should start there; this repo remains for history.
+
 给 AI agent 当「手和眼」的 Android 壳应用：agent 本体跑在远端沙盒里，手机上只装这个壳，
 负责执行工具调用——看屏幕、点按、跑 shell、开虚拟屏、操作内嵌浏览器——并把结果回传。
 
